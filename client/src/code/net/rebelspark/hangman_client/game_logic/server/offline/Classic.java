@@ -1,6 +1,7 @@
-package code.net.rebelspark.hangman_client.game_logic.offline;
+package code.net.rebelspark.hangman_client.game_logic.server.offline;
 
 import code.net.rebelspark.hangman_client.game_logic.client.KeyboardKeyStates;
+import code.net.rebelspark.hangman_client.game_logic.client.WordStats;
 import code.net.rebelspark.hangman_client.renderer.screens.in_game.BaseGameScreen;
 import code.net.rebelspark.hangman_client.renderer.overlay.in_game.EndOverlay;
 import code.net.rebelspark.hangman_client.renderer.features.button.Button;
@@ -88,6 +89,7 @@ public class Classic {
                 Logger.DEBUG("you lose :(");
                 Logger.DEBUG(currentWord);
                 //loss
+                WordStats.roundLost(currentWord, lives);
                 EndOverlay.triggerDelayedEndScreenOverlay(true);
                 Button.enableInputsTo(GameStates.END_SCREEN);
                 Button.disableInputsTo(GameStates.IN_GAME_BASE);
@@ -106,6 +108,7 @@ public class Classic {
         if (!correctLetters.contains('_')) {
             Logger.DEBUG("you win!");
             //win
+            WordStats.roundWon(currentWord, lives);
             EndOverlay.triggerDelayedEndScreenOverlay(true);
             Button.enableInputsTo(GameStates.END_SCREEN);
             Button.disableInputsTo(GameStates.IN_GAME_BASE);

@@ -1,7 +1,7 @@
 package code.net.rebelspark.hangman_client.renderer.features;
 
 import code.net.rebelspark.hangman_client.game_logic.client.KeyboardKeyStates;
-import code.net.rebelspark.hangman_client.game_logic.offline.Classic;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.Classic;
 import code.net.rebelspark.hangman_client.init.regestries.Fonts;
 import code.net.rebelspark.hangman_client.renderer.GamePanel;
 import code.net.rebelspark.hangman_client.renderer.features.button.Button;

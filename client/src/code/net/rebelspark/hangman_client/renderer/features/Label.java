@@ -106,9 +106,8 @@ public class Label {
         final int WINDOW_HEIGHT = GamePanel.panel.getHeight();
         Graphics2D g2d = (Graphics2D) g;
         g2d.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON);
-        FontMetrics fontMetrics;
         g2d.setFont(Fonts.RUBIK.deriveFont(textSize * WINDOW_HEIGHT));
-        fontMetrics = g2d.getFontMetrics();
+        FontMetrics fontMetrics = g2d.getFontMetrics();
         int X = drawFromTopLeft? (int)(x * WINDOW_WIDTH): (int)((x * WINDOW_WIDTH) - (fontMetrics.stringWidth(text) / 2.0));
         int Y = drawFromTopLeft? (int)(y * WINDOW_HEIGHT): (int)((y * WINDOW_HEIGHT) - ((fontMetrics.getDescent() + fontMetrics.getAscent()) / 2.0));
         g2d.setColor(textColor);

@@ -1,0 +1,19 @@
+Update ALPHA-0.3.2 changelog
+MINOR FEATURE UPDATE
+
+
+> gameplay changes:
+-> added 25 new words
+
+> qol changes:
+-> added word win rate trackers
+-> added screen to view your rates
+
+> backend changes:
+-> added obfuscator helper class
+-> added paragraph renderer feature
+
+> bug fixes:
+-> fixed bug where setText methods in Button.Properties wrongly took a float for text size instead of an int
+
+> delayed features:

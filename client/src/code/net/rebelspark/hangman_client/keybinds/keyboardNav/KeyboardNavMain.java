@@ -29,6 +29,7 @@ public class KeyboardNavMain {
         pairings.put(GameStates.SETTINGS, new SettingsKeyNav());
         pairings.put(GameStates.MAIN_MENU__EXIT_SCREEN, new ExitGameKeyNav());
         pairings.put(GameStates.GAME_MENU, new GameMenuKeyNav());
+        pairings.put(GameStates.WORD_STATS_VIEWER, new WordStatsKeyNav());
     }
     public static void updateScreen(GameStates screen) {
         currentScreen = pairings.getOrDefault(screen, new EMPTY_KeyNav());

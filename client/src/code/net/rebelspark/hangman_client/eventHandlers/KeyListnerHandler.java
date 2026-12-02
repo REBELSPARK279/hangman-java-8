@@ -33,6 +33,9 @@ public class KeyListnerHandler implements KeyListener {
             case GAME_MENU:
                 target = new GameMenu_Keybinds();
                 break;
+            case WORD_STATS_VIEWER:
+                target = new WordStats_Keybinds();
+                break;
             case IN_GAME_BASE:
                 target = new InGame_Keybinds();
                 break;

@@ -1,7 +1,6 @@
 package code.net.rebelspark.hangman_client.renderer.screens;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.OFFLINE_WORDLIST;
-import code.net.rebelspark.hangman_client.init.regestries.Fonts;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.OFFLINE_WORDLIST;
 import code.net.rebelspark.hangman_client.renderer.features.button.Button;
 import code.net.rebelspark.hangman_client.renderer.features.Keyboard;
 import code.net.rebelspark.hangman_client.renderer.features.Label;

@@ -1,6 +1,4 @@
-package code.net.rebelspark.hangman_client.game_logic.offline;
-
-import java.util.Locale;
+package code.net.rebelspark.hangman_client.game_logic.server.offline;
 
 public class OFFLINE_WORDLIST {
     public static final String[] OFFINE_WORDLIST = {
@@ -950,6 +948,31 @@ public class OFFLINE_WORDLIST {
             "eighteen",
             "nineteen",
             "twenty",
-            "finally"
+            "finally",
+            "vortex",
+            "handlebar",
+            "bracket",
+            "hover",
+            "hovercraft",
+            "darkness",
+            "turkey",
+            "horizon",
+            "wavelength",
+            "navigate",
+            "misalign",
+            "disalign",
+            "embargo",
+            "epilogue",
+            "prologue",
+            "interlude",
+            "exchange",
+            "aftershock",
+            "cyclonic",
+            "notepad",
+            "yahtzee",
+            "demographic",
+            "oceanic",
+            "abridge",
+            "answer"
     };
 }

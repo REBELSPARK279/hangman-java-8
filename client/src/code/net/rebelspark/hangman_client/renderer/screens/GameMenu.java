@@ -1,6 +1,8 @@
 package code.net.rebelspark.hangman_client.renderer.screens;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.Classic;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.Classic;
+import code.net.rebelspark.hangman_client.init.regestries.Sprites;
+import code.net.rebelspark.hangman_client.renderer.GamePanel;
 import code.net.rebelspark.hangman_client.renderer.features.button.Button;
 import code.net.rebelspark.hangman_client.renderer.features.Label;
 import code.net.rebelspark.hangman_client.state.GameStateHandler;
@@ -24,6 +26,9 @@ public class GameMenu {
 
     private static final Label MULTIPLAYER_LABEL = new Label.Properties(0.66f, 0.075f, "Multiplayer").textSize(75).build();
 
+    private static final Button WORD_STATS_BUTTON = new Button.Properties(GameStates.GAME_MENU, "WordStats", 0.95f, 0.9f, () -> GameStateHandler.triggerDelayedSetGameState(GameStates.WORD_STATS_VIEWER))
+            .setBounds(0.04f, GamePanel.matchHeightToWidth(0.04f)).setImage(Sprites.STATS_STATIC, Sprites.STATS_HOVER).build();
+
     public static void render(Graphics g) {
         EXIT.render(g);
 
@@ -31,5 +36,7 @@ public class GameMenu {
         NORMAL.render(g);
 
         MULTIPLAYER_LABEL.render(g);
+
+        WORD_STATS_BUTTON.render(g);
     }
 }

@@ -3,14 +3,12 @@ package code.net.rebelspark.hangman_client.renderer;
 import code.net.rebelspark.hangman_client.eventHandlers.KeyListnerHandler;
 import code.net.rebelspark.hangman_client.eventHandlers.MouseListenerHandler;
 import code.net.rebelspark.hangman_client.eventHandlers.MouseMovementHandler;
+import code.net.rebelspark.hangman_client.eventHandlers.MouseWheelHandler;
 import code.net.rebelspark.hangman_client.game_settings.FpsLimiter;
 import code.net.rebelspark.hangman_client.game_settings.ResolutionHandler;
 import code.net.rebelspark.hangman_client.init.regestries.Sprites;
 import code.net.rebelspark.hangman_client.renderer.overlay.common.DebugOverlay;
-import code.net.rebelspark.hangman_client.renderer.screens.GameMenu;
-import code.net.rebelspark.hangman_client.renderer.screens.MainMenu;
-import code.net.rebelspark.hangman_client.renderer.screens.Settings;
-import code.net.rebelspark.hangman_client.renderer.screens.SuggestWord;
+import code.net.rebelspark.hangman_client.renderer.screens.*;
 import code.net.rebelspark.hangman_client.renderer.screens.in_game.BaseGameScreen;
 import code.net.rebelspark.hangman_client.state.DebugState;
 import code.net.rebelspark.hangman_client.state.GameStateHandler;
@@ -37,6 +35,7 @@ public class GamePanel extends JPanel {
         addMouseMotionListener(new MouseMovementHandler());
         addMouseListener(new MouseListenerHandler());
         addKeyListener(new KeyListnerHandler());
+        addMouseWheelListener(new MouseWheelHandler());
     }
 
     public static void init() {
@@ -90,6 +89,12 @@ public class GamePanel extends JPanel {
                     break;
                 case SUGGEST_WORD:
                     SuggestWord.render(g);
+                    break;
+                case UPDATE_GAME:
+                    UpdateYourClient.render(g);
+                    break;
+                case WORD_STATS_VIEWER:
+                    WordStatsMenu.render(g);
                     break;
             }
             if (DebugState.debugOn) {

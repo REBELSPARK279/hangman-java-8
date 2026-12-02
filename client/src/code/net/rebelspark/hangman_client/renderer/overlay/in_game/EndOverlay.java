@@ -1,6 +1,6 @@
 package code.net.rebelspark.hangman_client.renderer.overlay.in_game;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.Classic;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.Classic;
 import code.net.rebelspark.hangman_client.renderer.features.button.Button;
 import code.net.rebelspark.hangman_client.renderer.features.FilledRect;
 import code.net.rebelspark.hangman_client.renderer.features.Label;

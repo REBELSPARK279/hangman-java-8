@@ -1,6 +1,6 @@
 package code.net.rebelspark.hangman_client.renderer.screens.in_game;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.Classic;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.Classic;
 import code.net.rebelspark.hangman_client.init.regestries.Fonts;
 import code.net.rebelspark.hangman_client.renderer.GamePanel;
 import code.net.rebelspark.hangman_client.renderer.overlay.in_game.EndOverlay;

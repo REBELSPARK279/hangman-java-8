@@ -1,6 +1,6 @@
 package code.net.rebelspark.hangman_client.init.verifications;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.OFFLINE_WORDLIST;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.OFFLINE_WORDLIST;
 import code.net.rebelspark.hangman_client.util.Logger;
 import code.net.rebelspark.hangman_client.util.exceptions.WordListException;
 

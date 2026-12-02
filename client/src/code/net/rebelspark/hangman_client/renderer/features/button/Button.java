@@ -294,15 +294,15 @@ public class Button implements InputtableFeature {
             return (setText(text, 65));
         }
 
-        public Properties setText(String text, float textSize) {
+        public Properties setText(String text, int textSize) {
             return (setText(text, textSize, Color.BLACK));
         }
 
-        public Properties setText(String text, float textSize, Color idleColor) {
+        public Properties setText(String text, int textSize, Color idleColor) {
             return (setText(text, textSize, idleColor, Color.BLACK));
         }
 
-        public Properties setText(final String text, final float textSize, final Color idleColor, final Color hoverColor) {
+        public Properties setText(final String text, final int textSize, final Color idleColor, final Color hoverColor) {
             if (setProperties.contains(Props.SET_TEXT)) {
                 Logger.FATAL(PROPERTY_ALR_DEFINED_MSG_LOGGER);
                 throw new IllegalSpriteArgumentException(PROPERTY_ALR_DEFINED_THROWED_MSG);

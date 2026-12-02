@@ -10,9 +10,13 @@ import java.io.InputStream;
 public class Sprites {
 
     public static BufferedImage ICON;
+    public static BufferedImage STATS_STATIC;
+    public static BufferedImage STATS_HOVER;
 
     public static void register() {
         ICON = registerSprite("/resources/sprite/icon/icon.png");
+        STATS_STATIC = registerSprite("/resources/sprite/menu/common/stats_icon/black.png");
+        STATS_HOVER = registerSprite("/resources/sprite/menu/common/stats_icon/dark_gray.png");
     }
 
     private static BufferedImage registerSprite(String path) {

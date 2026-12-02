@@ -1,6 +1,6 @@
 package code.net.rebelspark.hangman_client.keybinds.screens;
 
-import code.net.rebelspark.hangman_client.game_logic.offline.Classic;
+import code.net.rebelspark.hangman_client.game_logic.server.offline.Classic;
 import code.net.rebelspark.hangman_client.keybinds.handlers.KeybindInterface;
 import code.net.rebelspark.hangman_client.renderer.features.Keyboard;
 
